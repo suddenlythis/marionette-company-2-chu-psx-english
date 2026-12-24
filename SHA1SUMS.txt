@@ -1,0 +1,13 @@
+Marionette Company 2 Chu! (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+5607b3d2eb4363918a3317d1fdfbaa0ee4ae30f6  MarionetteCompany2Chu-EN-v1.0.zip
+
+Files inside the zip
+6eb206418b438af24c3135758351c48012dedde6  MarionetteCompany2Chu-EN-v1.0.xdelta
+
+Your original files
+344ab5fb85be2079b7fee019928c62a234f2b754  Marionette Company 2 Chu! (Japan) (Track 1).bin
+
+After patching
+f8e68784085491575b403d05659e0096014e50fd  Marionette Company 2 Chu! (English) (Track 1).bin
