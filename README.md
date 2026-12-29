@@ -1,4 +1,4 @@
-# Marionette Company 2 Chu! (PS1) English translation v1.0
+# Marionette Company 2 Chu! (PS1) English translation v1.0.1
 
 An unofficial fan translation patch for **Marionette Company 2 Chu!** (Marionette Company 2 Chu! / マリオネットカンパニー2 Chu!).
 It contains only the changes to the game's files, not the game. You need your own copy of
@@ -8,7 +8,7 @@ Marionette Company 2 Chu! is a simulation game from Micro Cabin, released in Jap
 
 Two broken marionettes are found in a storeroom at Ouka High that nobody ever opens. The school lends them to the Marionette Club, which has only two members. Your classmate Aresa grabs one. You get the other, Marin, and a month to bring her back to life: classes by day, the Lab after school, and a marionette who learns a little more about having a heart every time you talk to her.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/marionette-company-2-chu-psx-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/marionette-company-2-chu-psx-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -17,7 +17,7 @@ Two broken marionettes are found in a storeroom at Ouka High that nobody ever op
 
 ## Progress
 
-Version 1.0: the whole game in English, from the prologue and every route to the endings, the menus, the Lab, the parts and the pictures with text.
+Version 1.0.1: the whole game in English, from the prologue and every route to the endings, the menus, the Lab, the parts and the pictures with text.
 
 | Area | Status | Details |
 |---|---|---|
@@ -111,6 +111,7 @@ If you find a problem, please open an issue and say where in the game it happene
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-12-29 | Fixes the game hanging at boot in Beetle PSX HW in RetroArch. v1.0 works fine in other emulators such as DuckStation but was not working in Beetle PSX HW. The title screen credit now reads v1.0.1. |
 | v1.0 | 2026-12-24 | First release. The whole game in English, with an English name entry screen. |
 
 ---

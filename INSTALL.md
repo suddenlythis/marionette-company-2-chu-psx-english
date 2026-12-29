@@ -1,4 +1,4 @@
-# Installing Marionette Company 2 Chu!, the English translation (v1.0)
+# Installing Marionette Company 2 Chu!, the English translation (v1.0.1)
 
 The download contains only the changes to the game's files, not the game. You need your own copy of
 **Marionette Company 2 Chu! (Japan)** (SLPS-02743), the Redump version.
@@ -20,7 +20,7 @@ The download contains only the changes to the game's files, not the game. You ne
 
 | File | What it is |
 |---|---|
-| `MarionetteCompany2Chu-EN-v1.0.xdelta` | The patch |
+| `MarionetteCompany2Chu-EN-v1.0.1.xdelta` | The patch |
 | `Marionette Company 2 Chu! (English).cue` | Goes next to the patched file |
 | `README.txt` | The release notes, with these steps |
 
@@ -29,21 +29,21 @@ The download contains only the changes to the game's files, not the game. You ne
 ### With Delta Patcher
 
 1. Original file = your `Marionette Company 2 Chu! (Japan) (Track 1).bin`
-2. XDelta patch = `MarionetteCompany2Chu-EN-v1.0.xdelta`
+2. XDelta patch = `MarionetteCompany2Chu-EN-v1.0.1.xdelta`
 3. Tick "Backup original file" in the settings, then Apply patch.
 4. Rename the patched file to `Marionette Company 2 Chu! (English) (Track 1).bin`.
 
 ### With the command line
 
 ```
-xdelta3 -d -s "Marionette Company 2 Chu! (Japan) (Track 1).bin" "MarionetteCompany2Chu-EN-v1.0.xdelta" "Marionette Company 2 Chu! (English) (Track 1).bin"
+xdelta3 -d -s "Marionette Company 2 Chu! (Japan) (Track 1).bin" "MarionetteCompany2Chu-EN-v1.0.1.xdelta" "Marionette Company 2 Chu! (English) (Track 1).bin"
 ```
 
 To check the result, the patched file must be:
 
 | File | Size | SHA-1 |
 |---|---|---|
-| `Marionette Company 2 Chu! (English) (Track 1).bin` | 471,025,632 bytes | `f8e68784085491575b403d05659e0096014e50fd` |
+| `Marionette Company 2 Chu! (English) (Track 1).bin` | 471,025,632 bytes | `f2cfc306a6cd07f2cffab1fc9051324d02c4afe2` |
 
 ## After patching
 
